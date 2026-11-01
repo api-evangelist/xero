@@ -1,4 +1,4 @@
-# Xero (xero)
+# Xero
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,243 +66,306 @@
 
 Xero is a cloud-based accounting software platform that helps small and medium-sized businesses manage their finances. Xero provides a comprehensive developer platform with OAuth 2.0 APIs for accounting, payroll, assets, projects, files, bank feeds, and identity management. The Xero API enables third-party integrations to build custom accounting apps, automations, and business tools. Xero supports SDKs for .NET, Java, Node.js, PHP, Ruby, Python, and provides an MCP server for AI-assisted accounting workflows.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/xero/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/xero/refs/heads/main/apis.yml)
+**Areas:** Accounting · Bank Feeds · Finance · Financial Services · Invoicing · Payroll · Small Business
 
-## Tags
+## Xero on APIs.io
 
-- Accounting
-- Bank Feeds
-- Finance
-- Financial Services
-- Invoicing
-- Payroll
-- Small Business
+Everything profiled for Xero is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xero/](https://apis.io/providers/xero/)** — or go straight to one of the APIs or properties below.
 
-## Timestamps
+### APIs (14)
 
-- **Created:** 2024-11-07
-- **Modified:** 2026-05-30
+- [Xero Accounting API](https://apis.io/apis/xero/xero-accounting-api/) — The Accounting API from Xero — 140 operation(s) for accounting.
+- [Xero Asset API](https://apis.io/apis/xero/xero-asset-api/) — The Asset API from Xero — 4 operation(s) for asset.
+- [Xero Files API](https://apis.io/apis/xero/xero-files-api/) — Operations available to regular developers
+- [Xero Finance API](https://apis.io/apis/xero/xero-finance-api/) — The Finance API from Xero — 8 operation(s) for finance.
+- [Xero Identity API](https://apis.io/apis/xero/xero-identity-api/) — The Identity API from Xero — 2 operation(s) for identity.
+- [Xero PayrollAu API](https://apis.io/apis/xero/xero-payrollau-api/) — Operations available to regular developers
+- [Xero PayrollNz API](https://apis.io/apis/xero/xero-payrollnz-api/) — The PayrollNz API from Xero — 46 operation(s) for payrollnz.
+- [Xero PayrollUk API](https://apis.io/apis/xero/xero-payrolluk-api/) — The PayrollUk API from Xero — 47 operation(s) for payrolluk.
+- [Xero Project API](https://apis.io/apis/xero/xero-project-api/) — The Project API from Xero — 7 operation(s) for project.
+- [Xero Connections API](https://apis.io/apis/xero/connections/) — OAuth 2.0 connections endpoint for listing the Xero tenants authorized under an access token.
+- [Xero Account Data API](https://apis.io/apis/xero/xero-accountdata-api/) — The AccountData API from Xero — 3 operation(s) for accountdata.
+- [Xero Feed Connections API](https://apis.io/apis/xero/xero-feedconnections-api/) — The FeedConnections API from Xero — 5 operation(s) for feedconnections.
+- [Xero App Store API](https://apis.io/apis/xero/xero-app-store-api/) — The App Store API from Xero — 4 operation(s) for app store.
+- [Xero Bank Feeds API](https://apis.io/apis/xero/xero-bank-feeds-api/) — The Bank Feeds API from Xero — 5 operation(s) for bank feeds.
 
-## APIs
+### Published properties
 
-### Xero Accounting API
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-Core accounting API for the Xero platform. Supports creating and managing accounts, invoices, credit notes, bank transactions, contacts, payments, purchase orders, and financial reports. Provides comprehensive access to all accounting functions in Xero including chart of accounts, journal entries, tax rates, currencies, and tracking categories.
+#### AsyncAPI (1)
 
-- **Human URL:** [https://developer.xero.com/documentation/api/accounting/overview](https://developer.xero.com/documentation/api/accounting/overview)
-- **Base URL:** `https://api.xero.com/api.xro/2.0`
+Event-driven and webhook contracts.
 
-#### Tags
+- [Xero Webhooks](https://apis.io/asyncapis/xero/xero-webhooks-asyncapi/)
 
-- Accounting
-- Finance
-- Invoicing
+#### Event channels (2)
 
-#### Properties
+Individual events and webhooks the provider emits.
 
-- [Documentation](https://developer.xero.com/documentation/api/accounting/overview)
-- [OpenAPI](openapi/xero-accounting-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-accounting.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-accounting.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [AsyncAPI](asyncapi/xero-webhooks-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
+- [contacts](https://apis.io/channels/xero/contacts/)
+- [invoices](https://apis.io/channels/xero/invoices/)
 
-### Xero Assets API
+#### GraphQL (1)
 
-API for managing fixed assets in Xero. Supports registering and depreciating assets, managing asset types, and running depreciation calculations. Enables automated fixed asset lifecycle management integrated with Xero accounting.
+GraphQL schemas.
 
-- **Human URL:** [https://developer.xero.com/documentation/api/assets/overview](https://developer.xero.com/documentation/api/assets/overview)
-- **Base URL:** `https://api.xero.com/assets.xro/1.0`
+- [Moved to /providers/xero/](https://apis.io/graphqls/xero/xero-graphql/)
 
-#### Tags
+#### MCP servers (2)
 
-- Assets
-- Depreciation
-- Finance
+Model Context Protocol servers that expose the API to agents.
 
-#### Properties
+- [xero](https://apis.io/servers/xero/xero/)
+- [xero-mcp-server](https://apis.io/servers/xero/xero-mcp-server/)
 
-- [Documentation](https://developer.xero.com/documentation/api/assets/overview)
-- [OpenAPI](openapi/xero-assets-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-assets.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-assets.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Agentic access (1)
 
-### Xero Bank Feeds API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-API for importing bank transaction data into Xero from financial institutions and fintech providers. Enables creation and management of bank feed connections and statement lines for automated bank reconciliation workflows.
-
-- **Human URL:** [https://developer.xero.com/documentation/api/bank-feeds/overview](https://developer.xero.com/documentation/api/bank-feeds/overview)
-- **Base URL:** `https://api.xero.com/bankfeeds.xro/1.0`
-
-#### Tags
-
-- Bank Feeds
-- Banking
-- Reconciliation
-
-#### Properties
-
-- [Documentation](https://developer.xero.com/documentation/api/bank-feeds/overview)
-- [OpenAPI](openapi/xero-bankfeeds-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-bankfeeds.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-bankfeeds.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Xero Finance API
-
-API providing access to financial statements, balance sheets, profit and loss reports, and cash flow summaries for Xero organizations. Supports bank statement accounting, account usage, and lock history for financial analysis and reporting applications.
-
-- **Human URL:** [https://developer.xero.com/documentation/api/finance/overview](https://developer.xero.com/documentation/api/finance/overview)
-- **Base URL:** `https://api.xero.com/finance.xro/1.0`
-
-#### Tags
-
-- Finance
-- Financial Reporting
-- Reports
-
-#### Properties
-
-- [Documentation](https://developer.xero.com/documentation/api/finance/overview)
-- [OpenAPI](openapi/xero-finance-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-finance.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-finance.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Xero Identity API
-
-OAuth 2.0 authentication and authorization API for the Xero platform. Manages connections to Xero organizations, user identity, and refresh token lifecycle. Required for all Xero API integrations to obtain and manage access tokens.
-
-- **Human URL:** [https://developer.xero.com/documentation/guides/oauth2/overview/](https://developer.xero.com/documentation/guides/oauth2/overview/)
-- **Base URL:** `https://identity.xero.com`
-
-#### Tags
-
-- Authentication
-- Identity
-- OAuth 2.0
-
-#### Properties
-
-- [Documentation](https://developer.xero.com/documentation/guides/oauth2/overview/)
-- [OpenAPI](openapi/xero-identity-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-identity.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-identity.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Xero Payroll Australia API
-
-Payroll management API for Australian businesses using Xero. Supports managing employees, pay runs, pay slips, leave applications, payroll calendars, tax declarations, and superannuation. Compliant with Australian payroll regulations including Single Touch Payroll (STP).
-
-- **Human URL:** [https://developer.xero.com/documentation/api/payroll-au/overview](https://developer.xero.com/documentation/api/payroll-au/overview)
-- **Base URL:** `https://api.xero.com/payroll.xro/1.0`
-
-#### Tags
-
-- Australia
-- Payroll
-- Superannuation
-
-#### Properties
-
-- [Documentation](https://developer.xero.com/documentation/api/payroll-au/overview)
-- [OpenAPI](openapi/xero-payroll-au-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-payroll-au.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-payroll-au.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Xero Payroll New Zealand API
-
-Payroll management API for New Zealand businesses using Xero. Supports managing employees, pay runs, pay slips, leave management, and compliance with New Zealand payroll regulations including KiwiSaver and PAYE.
-
-- **Human URL:** [https://developer.xero.com/documentation/api/payroll-nz/overview](https://developer.xero.com/documentation/api/payroll-nz/overview)
-- **Base URL:** `https://api.xero.com/payroll.xro/1.0`
-
-#### Tags
-
-- New Zealand
-- Payroll
-
-#### Properties
-
-- [Documentation](https://developer.xero.com/documentation/api/payroll-nz/overview)
-- [OpenAPI](openapi/xero-payroll-nz-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-payroll-nz.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-payroll-nz.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Xero Payroll United Kingdom API
-
-Payroll management API for UK businesses using Xero. Supports managing employees, pay runs, pay slips, leave, and compliance with UK payroll regulations including PAYE, national insurance, pensions, and Real Time Information (RTI) submissions to HMRC.
-
-- **Human URL:** [https://developer.xero.com/documentation/api/payroll-uk/overview](https://developer.xero.com/documentation/api/payroll-uk/overview)
-- **Base URL:** `https://api.xero.com/payroll.xro/1.0`
-
-#### Tags
-
-- Payroll
-- United Kingdom
-
-#### Properties
-
-- [Documentation](https://developer.xero.com/documentation/api/payroll-uk/overview)
-- [OpenAPI](openapi/xero-payroll-uk-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-payroll-uk.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-payroll-uk.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Xero Projects API
-
-Project tracking and time management API for Xero. Supports creating and managing projects, tasks, time entries, and expenses. Enables integration of project-based billing with Xero accounting for professional services and project-based businesses.
-
-- **Human URL:** [https://developer.xero.com/documentation/api/projects/overview](https://developer.xero.com/documentation/api/projects/overview)
-- **Base URL:** `https://api.xero.com/projects.xro/2.0`
-
-#### Tags
-
-- Projects
-- Time Tracking
-
-#### Properties
-
-- [Documentation](https://developer.xero.com/documentation/api/projects/overview)
-- [OpenAPI](openapi/xero-projects-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-projects.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-projects.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Xero Files API
-
-File storage and management API for Xero. Supports uploading, organizing, and attaching files to accounting objects in Xero. Enables document management workflows integrated with accounting records for invoices, receipts, and other financial documents.
-
-- **Human URL:** [https://developer.xero.com/documentation/api/files/overview](https://developer.xero.com/documentation/api/files/overview)
-- **Base URL:** `https://api.xero.com/files.xro/1.0`
-
-#### Tags
-
-- Documents
-- Files
-- Storage
-
-#### Properties
-
-- [Documentation](https://developer.xero.com/documentation/api/files/overview)
-- [OpenAPI](openapi/xero-files-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/xero-files.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/xero-files.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [LinkedIn](https://www.linkedin.com/company/xero)
-- [Portal](https://developer.xero.com/)
+- [Xero Agentic Access](https://apis.io/agentic-access/xero/xero-agentic-access/)
+
+#### JSON Schema (448)
+
+The data models the API reads and writes.
+
+- [AccessToken](https://apis.io/schemas/xero/xero-accesstoken/)
+- [Account](https://apis.io/schemas/xero/xero-account/)
+- [AccountBalancesResponse](https://apis.io/schemas/xero/xero-account-balances-response/)
+- [AccountMovementsResponse](https://apis.io/schemas/xero/xero-account-movements-response/)
+- [AccountTransactionsResponse](https://apis.io/schemas/xero/xero-account-transactions-response/)
+- [Accounts](https://apis.io/schemas/xero/xero-accounts/)
+- [AccountsPayable](https://apis.io/schemas/xero/xero-accountspayable/)
+- [AccountsReceivable](https://apis.io/schemas/xero/xero-accountsreceivable/)
+- [AccountType](https://apis.io/schemas/xero/xero-accounttype/)
+- [Action](https://apis.io/schemas/xero/xero-action/)
+- [Actions](https://apis.io/schemas/xero/xero-actions/)
+- [Address](https://apis.io/schemas/xero/xero-address/)
+- [AddressForOrganisation](https://apis.io/schemas/xero/xero-addressfororganisation/)
+- [Allocation](https://apis.io/schemas/xero/xero-allocation/)
+- [Allocations](https://apis.io/schemas/xero/xero-allocations/)
+- [AllowanceCategory](https://apis.io/schemas/xero/xero-allowancecategory/)
+- [AllowanceType](https://apis.io/schemas/xero/xero-allowancetype/)
+- [Amount](https://apis.io/schemas/xero/xero-amount/)
+- [APIException](https://apis.io/schemas/xero/xero-apiexception/)
+- [Asset](https://apis.io/schemas/xero/xero-asset/)
+- [AssetType](https://apis.io/schemas/xero/xero-asset-type/)
+- [Assets](https://apis.io/schemas/xero/xero-assets/)
+- [AssetStatus](https://apis.io/schemas/xero/xero-assetstatus/)
+- [AssetStatusQueryParam](https://apis.io/schemas/xero/xero-assetstatusqueryparam/)
+- [AssetType](https://apis.io/schemas/xero/xero-assettype/)
+- …and 423 more published on APIs.io
+
+#### JSON Structure (1)
+
+Data models expressed in JSON Structure.
+
+- [Xero Structure](https://apis.io/json-structure/xero/xero-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Xero Context](https://apis.io/jsonld/xero/xero-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Xero Domain Vocabulary](https://apis.io/vocabularies/xero/xero-vocabulary/)
+
+#### Examples (327)
+
+Example requests and responses.
+
+- [Xero Approveleaveapplication Example](https://apis.io/examples/xero/xero-approveleaveapplication-example/)
+- [Xero Approvetimesheet Example](https://apis.io/examples/xero/xero-approvetimesheet-example/)
+- [Xero Createaccount Example](https://apis.io/examples/xero/xero-createaccount-example/)
+- [Xero Createaccountattachmentbyfilename Example](https://apis.io/examples/xero/xero-createaccountattachmentbyfilename-example/)
+- [Xero Createasset Example](https://apis.io/examples/xero/xero-createasset-example/)
+- [Xero Createassettype Example](https://apis.io/examples/xero/xero-createassettype-example/)
+- [Xero Createbanktransactionattachmentbyfilename Example](https://apis.io/examples/xero/xero-createbanktransactionattachmentbyfilename-example/)
+- [Xero Createbanktransactions Example](https://apis.io/examples/xero/xero-createbanktransactions-example/)
+- [Xero Createbanktransfer Example](https://apis.io/examples/xero/xero-createbanktransfer-example/)
+- [Xero Createbanktransferattachmentbyfilename Example](https://apis.io/examples/xero/xero-createbanktransferattachmentbyfilename-example/)
+- [Xero Createbatchpayment Example](https://apis.io/examples/xero/xero-createbatchpayment-example/)
+- [Xero Createbatchpaymenthistoryrecord Example](https://apis.io/examples/xero/xero-createbatchpaymenthistoryrecord-example/)
+- [Xero Createbenefit Example](https://apis.io/examples/xero/xero-createbenefit-example/)
+- [Xero Createbrandingthemepaymentservices Example](https://apis.io/examples/xero/xero-createbrandingthemepaymentservices-example/)
+- [Xero Createcontactattachmentbyfilename Example](https://apis.io/examples/xero/xero-createcontactattachmentbyfilename-example/)
+- [Xero Createcontactgroup Example](https://apis.io/examples/xero/xero-createcontactgroup-example/)
+- [Xero Createcontactgroupcontacts Example](https://apis.io/examples/xero/xero-createcontactgroupcontacts-example/)
+- [Xero Createcontacts Example](https://apis.io/examples/xero/xero-createcontacts-example/)
+- [Xero Createcreditnoteallocation Example](https://apis.io/examples/xero/xero-createcreditnoteallocation-example/)
+- [Xero Createcreditnoteattachmentbyfilename Example](https://apis.io/examples/xero/xero-createcreditnoteattachmentbyfilename-example/)
+- [Xero Createcreditnotes Example](https://apis.io/examples/xero/xero-createcreditnotes-example/)
+- [Xero Createcurrency Example](https://apis.io/examples/xero/xero-createcurrency-example/)
+- [Xero Creatededuction Example](https://apis.io/examples/xero/xero-creatededuction-example/)
+- [Xero Createearningsrate Example](https://apis.io/examples/xero/xero-createearningsrate-example/)
+- [Xero Createemployee Example](https://apis.io/examples/xero/xero-createemployee-example/)
+- …and 302 more published on APIs.io
+
+#### Collections (30)
+
+Postman and Open Collection request collections.
+
+- [Xero Accounting API](https://apis.io/collections/xero/open-xero-accounting/)
+- [Xero Accounting API](https://apis.io/collections/xero/open-xero-accounting-api/)
+- [Xero Accounting Asset API](https://apis.io/collections/xero/open-xero-asset-api/)
+- [Xero Assets API](https://apis.io/collections/xero/open-xero-assets/)
+- [Xero Bank Feeds API](https://apis.io/collections/xero/open-xero-bankfeeds/)
+- [Xero Accounting BankFeeds API](https://apis.io/collections/xero/open-xero-bankfeeds-api/)
+- [Xero Files API](https://apis.io/collections/xero/open-xero-files/)
+- [Xero Accounting Files API](https://apis.io/collections/xero/open-xero-files-api/)
+- [Xero Finance API](https://apis.io/collections/xero/open-xero-finance/)
+- [Xero Accounting Finance API](https://apis.io/collections/xero/open-xero-finance-api/)
+- [Xero OAuth 2 Identity Service API](https://apis.io/collections/xero/open-xero-identity/)
+- [Xero Accounting Identity API](https://apis.io/collections/xero/open-xero-identity-api/)
+- [Xero Payroll AU API](https://apis.io/collections/xero/open-xero-payroll-au/)
+- [Xero Payroll NZ](https://apis.io/collections/xero/open-xero-payroll-nz/)
+- [Xero Payroll UK](https://apis.io/collections/xero/open-xero-payroll-uk/)
+- [Xero Accounting PayrollAu API](https://apis.io/collections/xero/open-xero-payrollau-api/)
+- [Xero Accounting PayrollNz API](https://apis.io/collections/xero/open-xero-payrollnz-api/)
+- [Xero Accounting PayrollUk API](https://apis.io/collections/xero/open-xero-payrolluk-api/)
+- [Xero Accounting Project API](https://apis.io/collections/xero/open-xero-project-api/)
+- [Xero Projects API](https://apis.io/collections/xero/open-xero-projects/)
+- [Xero Accounting API](https://apis.io/collections/xero/postman-xero-accounting-api/)
+- [Xero Accounting Asset API](https://apis.io/collections/xero/postman-xero-asset-api/)
+- [Xero Accounting BankFeeds API](https://apis.io/collections/xero/postman-xero-bankfeeds-api/)
+- [Xero Accounting Files API](https://apis.io/collections/xero/postman-xero-files-api/)
+- [Xero Accounting Finance API](https://apis.io/collections/xero/postman-xero-finance-api/)
+- …and 5 more published on APIs.io
+
+#### Overlays (15)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Xero Account Data Api Overlay](https://apis.io/overlays/xero/xero-account-data-api-overlay/)
+- [Xero Accounting Api Overlay](https://apis.io/overlays/xero/xero-accounting-api-overlay/)
+- [Xero App Store Api Overlay](https://apis.io/overlays/xero/xero-app-store-api-overlay/)
+- [Xero Asset Api Overlay](https://apis.io/overlays/xero/xero-asset-api-overlay/)
+- [Xero Bank Feeds Api Overlay](https://apis.io/overlays/xero/xero-bank-feeds-api-overlay/)
+- [Xero Bank Feeds V2 Api Overlay](https://apis.io/overlays/xero/xero-bank-feeds-v2-api-overlay/)
+- [Xero Files Api Overlay](https://apis.io/overlays/xero/xero-files-api-overlay/)
+- [Xero Finance Api Overlay](https://apis.io/overlays/xero/xero-finance-api-overlay/)
+- [Xero Identity Api Overlay](https://apis.io/overlays/xero/xero-identity-api-overlay/)
+- [Xero Payrollau Api Overlay](https://apis.io/overlays/xero/xero-payrollau-api-overlay/)
+- [Xero Payrollau V2 Api Overlay](https://apis.io/overlays/xero/xero-payrollau-v2-api-overlay/)
+- [Xero Payrollnz Api Overlay](https://apis.io/overlays/xero/xero-payrollnz-api-overlay/)
+- [Xero Payrolluk Api Overlay](https://apis.io/overlays/xero/xero-payrolluk-api-overlay/)
+- [Xero Project Api Overlay](https://apis.io/overlays/xero/xero-project-api-overlay/)
+- [Xero Webhooks Api Overlay](https://apis.io/overlays/xero/xero-webhooks-api-overlay/)
+
+#### Governance rules (4)
+
+Spectral rulesets for the provider's contracts.
+
+- [Xero — asyncapi rules](https://apis.io/rules/xero/xero-asyncapi-spectral-rules/)
+- [Xero — jsonschema rules](https://apis.io/rules/xero/xero-jsonschema-spectral-rules/)
+- [Xero API Rules](https://apis.io/rules/xero/xero-rules/)
+- [Xero — xero openapi rules](https://apis.io/rules/xero/xero-xero-openapi-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Xero Authentication](https://apis.io/security/xero/xero-authentication/)
+- [Xero Domain Security](https://apis.io/security/xero/xero-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Xero Scopes](https://apis.io/scopes/xero/xero-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Xero Plans Pricing](https://apis.io/plans/xero/xero-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Xero Rate Limits](https://apis.io/rate-limits/xero/xero-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Xero Finops](https://apis.io/finops/xero/xero-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.xero.com/)
 - [Documentation](https://developer.xero.com/documentation/)
-- [Getting Started](https://developer.xero.com/documentation/getting-started-guide/)
-- [Authentication](https://developer.xero.com/documentation/guides/oauth2/overview/)
-- [S D Ks](https://developer.xero.com/documentation/sdks-and-tools/libraries/overview/)
-- [Webhooks](https://developer.xero.com/documentation/guides/webhooks/overview/)
+- [Getting started](https://developer.xero.com/documentation/getting-started-guide/)
+- [API reference](https://developer.xero.com/documentation/api/accounting/overview)
+- [Pricing](https://developer.xero.com/pricing)
+- [Sign up](https://www.xero.com/signup/)
+- [Support](https://central.xero.com/)
 - [Changelog](https://developer.xero.com/changelog)
 - [Blog](https://devblog.xero.com/)
-- [F A Q](https://developer.xero.com/faq)
-- [Terms of Service](https://developer.xero.com/xero-developer-platform-terms-conditions/)
-- [Privacy Policy](https://www.xero.com/us/legal/privacy/)
-- [Status Page](https://status.xero.com/)
-- [Sign Up](https://www.xero.com/us/signup/developers/)
-- [GitHub Organization](https://github.com/XeroAPI)
-- [M C P Server](https://github.com/XeroAPI/xero-mcp-server)
+- [Security](https://www.xero.com/security/)
+- [Terms of service](https://developer.xero.com/xero-developer-platform-terms-conditions/)
+- [Privacy policy](https://www.xero.com/us/legal/privacy/)
+- [GitHub](https://github.com/XeroAPI)
+- [Status](https://status.xero.com/)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 84.5** — exemplar · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.7 |
+| Contract quality | 76.2 |
+| Contract governance | 86.4 |
+| Operational transparency | 92.1 |
+| Developer ergonomics | 81.5 |
+| Access clarity | 76.3 |
+
+**Agent readiness 66.2** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | yes |
+| Agent Skills | derived (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 34.3** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xero/](https://apis.io/providers/xero/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Xero: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/xero/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
