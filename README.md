@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Xero is a cloud-based accounting software platform that helps small and medium-sized businesses manage their finances. Xero provides a comprehensive developer platform with OAuth 2.0 APIs for accounting, payroll, assets, projects, files, bank feeds, and identity management. The Xero API enables third-party integrations to build custom accounting apps, automations, and business tools. Xero supports SDKs for .NET, Java, Node.js, PHP, Ruby, Python, and provides an MCP server for AI-assisted accounting workflows.
+Xero is a cloud‑based accounting software platform that helps small and medium‑sized businesses manage their finances, invoicing, payroll, and banking. Its developer platform offers a comprehensive suite of OAuth 2.0 APIs covering accounting, payroll, assets, projects, files, bank feeds, and identity management, enabling third‑party integrations to build custom accounting applications, automations, and business tools. Xero provides SDKs for .NET, Java, Node.js, PHP, Ruby, Python, and hosts an MCP server for AI‑assisted accounting workflows, delivering a robust ecosystem for developers and enterprises alike.
 
 **Areas:** Accounting · Bank Feeds · Finance · Financial Services · Invoicing · Payroll · Small Business
 
@@ -86,17 +86,18 @@ Everything profiled for Xero is published on APIs.io rather than in this reposit
 - [Xero Connections API](https://apis.io/apis/xero/connections/) — OAuth 2.0 connections endpoint for listing the Xero tenants authorized under an access token.
 - [Xero Account Data API](https://apis.io/apis/xero/xero-accountdata-api/) — The AccountData API from Xero — 3 operation(s) for accountdata.
 - [Xero Feed Connections API](https://apis.io/apis/xero/xero-feedconnections-api/) — The FeedConnections API from Xero — 5 operation(s) for feedconnections.
-- [Xero App Store API](https://apis.io/apis/xero/xero-app-store-api/) — The App Store API from Xero — 4 operation(s) for app store.
-- [Xero Bank Feeds API](https://apis.io/apis/xero/xero-bank-feeds-api/) — The Bank Feeds API from Xero — 5 operation(s) for bank feeds.
+- [Xero App Store API](https://apis.io/apis/xero/xero-app-store-api/) — The App Store API from Xero, for app store.
+- [Xero Bank Feeds API](https://apis.io/apis/xero/xero-bank-feeds-api/) — The Bank Feeds API from Xero, for bank feeds.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### AsyncAPI (1)
+#### AsyncAPI (2)
 
 Event-driven and webhook contracts.
 
+- [Xero Webhooks](https://apis.io/asyncapis/xero/xero-webhooks/)
 - [Xero Webhooks](https://apis.io/asyncapis/xero/xero-webhooks-asyncapi/)
 
 #### Event channels (2)
@@ -106,17 +107,10 @@ Individual events and webhooks the provider emits.
 - [contacts](https://apis.io/channels/xero/contacts/)
 - [invoices](https://apis.io/channels/xero/invoices/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/xero/](https://apis.io/graphqls/xero/xero-graphql/)
-
-#### MCP servers (2)
+#### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
 
-- [xero](https://apis.io/servers/xero/xero/)
 - [xero-mcp-server](https://apis.io/servers/xero/xero-mcp-server/)
 
 #### Agentic access (1)
@@ -236,33 +230,43 @@ Postman and Open Collection request collections.
 - [Xero Accounting Finance API](https://apis.io/collections/xero/postman-xero-finance-api/)
 - …and 5 more published on APIs.io
 
-#### Overlays (15)
+#### Overlays (28)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Xero Account Data Api Overlay](https://apis.io/overlays/xero/xero-account-data-api-overlay/)
+- [Xero Accountdata Api Phrasing Overlay](https://apis.io/overlays/xero/xero-accountdata-api-phrasing-overlay/)
 - [Xero Accounting Api Overlay](https://apis.io/overlays/xero/xero-accounting-api-overlay/)
+- [Xero Accounting Api Phrasing Overlay](https://apis.io/overlays/xero/xero-accounting-api-phrasing-overlay/)
 - [Xero App Store Api Overlay](https://apis.io/overlays/xero/xero-app-store-api-overlay/)
+- [Xero App Store Api Phrasing Overlay](https://apis.io/overlays/xero/xero-app-store-api-phrasing-overlay/)
 - [Xero Asset Api Overlay](https://apis.io/overlays/xero/xero-asset-api-overlay/)
+- [Xero Asset Api Phrasing Overlay](https://apis.io/overlays/xero/xero-asset-api-phrasing-overlay/)
 - [Xero Bank Feeds Api Overlay](https://apis.io/overlays/xero/xero-bank-feeds-api-overlay/)
+- [Xero Bank Feeds Api Phrasing Overlay](https://apis.io/overlays/xero/xero-bank-feeds-api-phrasing-overlay/)
 - [Xero Bank Feeds V2 Api Overlay](https://apis.io/overlays/xero/xero-bank-feeds-v2-api-overlay/)
+- [Xero Feedconnections Api Phrasing Overlay](https://apis.io/overlays/xero/xero-feedconnections-api-phrasing-overlay/)
 - [Xero Files Api Overlay](https://apis.io/overlays/xero/xero-files-api-overlay/)
+- [Xero Files Api Phrasing Overlay](https://apis.io/overlays/xero/xero-files-api-phrasing-overlay/)
 - [Xero Finance Api Overlay](https://apis.io/overlays/xero/xero-finance-api-overlay/)
+- [Xero Finance Api Phrasing Overlay](https://apis.io/overlays/xero/xero-finance-api-phrasing-overlay/)
 - [Xero Identity Api Overlay](https://apis.io/overlays/xero/xero-identity-api-overlay/)
+- [Xero Identity Api Phrasing Overlay](https://apis.io/overlays/xero/xero-identity-api-phrasing-overlay/)
 - [Xero Payrollau Api Overlay](https://apis.io/overlays/xero/xero-payrollau-api-overlay/)
+- [Xero Payrollau Api Phrasing Overlay](https://apis.io/overlays/xero/xero-payrollau-api-phrasing-overlay/)
 - [Xero Payrollau V2 Api Overlay](https://apis.io/overlays/xero/xero-payrollau-v2-api-overlay/)
 - [Xero Payrollnz Api Overlay](https://apis.io/overlays/xero/xero-payrollnz-api-overlay/)
+- [Xero Payrollnz Api Phrasing Overlay](https://apis.io/overlays/xero/xero-payrollnz-api-phrasing-overlay/)
 - [Xero Payrolluk Api Overlay](https://apis.io/overlays/xero/xero-payrolluk-api-overlay/)
-- [Xero Project Api Overlay](https://apis.io/overlays/xero/xero-project-api-overlay/)
-- [Xero Webhooks Api Overlay](https://apis.io/overlays/xero/xero-webhooks-api-overlay/)
+- [Xero Payrolluk Api Phrasing Overlay](https://apis.io/overlays/xero/xero-payrolluk-api-phrasing-overlay/)
+- …and 3 more published on APIs.io
 
-#### Governance rules (4)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Xero — asyncapi rules](https://apis.io/rules/xero/xero-asyncapi-spectral-rules/)
 - [Xero — jsonschema rules](https://apis.io/rules/xero/xero-jsonschema-spectral-rules/)
-- [Xero API Rules](https://apis.io/rules/xero/xero-rules/)
 - [Xero — xero openapi rules](https://apis.io/rules/xero/xero-xero-openapi-spectral-rules/)
 
 #### Security (2)
@@ -278,11 +282,12 @@ The permissions the API asks for.
 
 - [Xero Scopes](https://apis.io/scopes/xero/xero-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Xero Plans Pricing](https://apis.io/plans/xero/xero-plans-pricing/)
+- [Xero Price Estimates](https://apis.io/plans/xero/xero-price-estimates/)
 
 #### Rate limits (1)
 
@@ -317,31 +322,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 84.5** — exemplar · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 87.2** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 76.7 |
-| Contract quality | 76.2 |
+| Discoverability | 93.3 |
+| Contract quality | 75.9 |
 | Contract governance | 86.4 |
-| Operational transparency | 92.1 |
+| Operational transparency | 90.5 |
 | Developer ergonomics | 81.5 |
-| Access clarity | 76.3 |
+| Access clarity | 83.0 |
 
-**Agent readiness 66.2** — agent-native
+**Agent readiness 56.0** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | verified |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -349,10 +354,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | yes |
+| Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 34.3** — Employment & Payroll
 
